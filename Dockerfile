@@ -25,8 +25,8 @@ EOF
 ARG MOD_AUTH_OPENIDC_VERSION=2.4.18.1
 # NOTE: Always use compatible version of liboauth2 and mod_oauth2,
 #       otherwise mod_oauth2 will fail to load due to missing shared library.
-ARG LIBOAUTH2_VERSION=2.1.1
-ARG MOD_OAUTH2_VERSION=4.1.0
+ARG LIBOAUTH2_VERSION=2.4.0
+ARG MOD_OAUTH2_VERSION=4.2.0
 ARG TARGETARCH
 RUN <<EOF bash -xe
 # TODO(mnaser): mod_auth_openidc and mod_auth2 does not have aarch64 builds
